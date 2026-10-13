@@ -1,5 +1,5 @@
 ## Avaluate
-Summary: I do as I wish.
+Summary: I do as I wish. I also happen to be a 2nd year Computer Science student. This is my personal account.
 
 I'm currently working on a Roblox fighting game called Rise of Corruption, so don't expect any fixes for MultipleRobloxInstances.
 ## Information
