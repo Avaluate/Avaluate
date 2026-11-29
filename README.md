@@ -1,7 +1,7 @@
 <img width="2040" height="720" alt="Avaluate GitHub Banner" src="https://github.com/user-attachments/assets/e7eb4aac-af93-43cc-b02a-8944d1cde05f" />
 <br><br>
 
-Out of honesty I won't claim to know anything in-depth. However, the die is cast, and there is no turning back. I'm currently working on a Roblox fighting game called Rise of Corruption, though you are probably looking for [Multiple Roblox Instances](https://github.com/Avaluate/MultipleRobloxInstances).
+out of honesty I won't claim to know anything in-depth. however, the die is cast, and there is no turning back. i'm currently working on a Roblox fighting game called Rise of Corruption, though you are probably looking for [Multiple Roblox Instances](https://github.com/Avaluate/MultipleRobloxInstances)
 
 ## okay, what can you do?
 <details><summary>Things I learnt myself</summary>
