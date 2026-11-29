@@ -17,7 +17,7 @@ out of honesty I won't claim to know anything in-depth. however, the die is cast
 - <b>Not exactly programming:</b> HTML, CSS, SQL<br>
 - <b>Definitely not programming but something people must brag about:</b> I know how to use agentic tools like OpenCode
 
-<br>Context: as of 2026, I am a 2nd year Computer Science student.
+<br>Context: as of 2026, I am a 2nd year Computer Science student. I have NO life, being predicted a first class (1:1).
 </details>
 
 ## how can i talk to you?
